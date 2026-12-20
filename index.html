@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ramajeyam Sivandhaperumal — Safety Supervisor · Data · Security · UI/UX</title>
+<meta name="description" content="Ramajeyam Sivandhaperumal: Civil Engineering diploma, 7+ years in construction and rail track safety, now AI & Data Science. Track Access Supervisor, Safety Supervisor, Credit Analyst, Cybersecurity Analyst, Data Analyst and UI/UX Designer.">
+<meta property="og:title" content="Ramajeyam Sivandhaperumal — One person, many roles">
+<meta property="og:description" content="From rail track safety to data, security and design. Explore every role I'm ready for.">
+<meta property="og:type" content="website">
+<!-- TODO: add a 1200x630 image named preview.jpg to the repo, then uncomment -->
+<!-- <meta property="og:image" content="preview.jpg"> -->
+<script>document.documentElement.classList.add('js');</script>
+<style>
+  :root {
+    --bg: #070d1a; --bg2: #0c1526; --panel: #111b30; --text: #eaf0fb; --muted: #9db0cf;
+    --accent: #38bdf8; --accent2: #fbbf24; --border: #1f2e4a; --glow: rgba(56,189,248,.18);
+  }
+  @media (prefers-color-scheme: light) {
+    :root { --bg: #f4f7fc; --bg2: #eaf0fa; --panel: #ffffff; --text: #0f1b33; --muted: #50618a; --accent: #0369a1; --accent2: #b45309; --border: #d6e0f0; --glow: rgba(3,105,161,.12); }
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; scroll-padding-top: 70px; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; overflow-x: hidden; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 1020px; margin: 0 auto; padding: 0 20px; position: relative; z-index: 1; }
+
+  /* progress bar */
+  #progress { position: fixed; top: 0; left: 0; height: 3px; width: 0; background: repeating-linear-gradient(45deg, var(--accent2) 0 10px, #111 10px 20px); z-index: 50; }
+
+  /* nav */
+  nav { position: sticky; top: 0; background: color-mix(in srgb, var(--bg) 85%, transparent); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); z-index: 40; }
+  nav .wrap { display: flex; justify-content: space-between; align-items: center; height: 58px; }
+  nav .brand { font-weight: 800; letter-spacing: .3px; color: var(--text); }
+  nav .brand b { color: var(--accent2); }
+  nav ul { display: flex; gap: 6px; list-style: none; font-size: .9rem; }
+  nav ul a { color: var(--muted); padding: 6px 10px; border-radius: 8px; display: block; }
+  nav ul a:hover, nav ul a.active { color: var(--text); background: var(--glow); text-decoration: none; }
+
+  /* hero */
+  header.hero { position: relative; padding: 90px 0 70px; overflow: hidden; }
+  .blob { position: absolute; border-radius: 50%; filter: blur(70px); opacity: .5; animation: float 14s ease-in-out infinite; }
+  .blob.b1 { width: 340px; height: 340px; background: var(--accent); top: -80px; right: -60px; opacity: .25; }
+  .blob.b2 { width: 280px; height: 280px; background: var(--accent2); bottom: -90px; left: -60px; opacity: .18; animation-delay: -6s; }
+  @keyframes float { 0%,100% { transform: translate(0,0) scale(1); } 50% { transform: translate(30px,-25px) scale(1.08); } }
+  .tag { display: inline-flex; align-items: center; gap: 8px; font-size: .82rem; color: var(--accent2); border: 1px solid var(--accent2); padding: 3px 12px; border-radius: 999px; margin-bottom: 20px; }
+  .dot { width: 8px; height: 8px; border-radius: 50%; background: #22c55e; animation: pulse 1.8s infinite; }
+  @keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(34,197,94,.6); } 100% { box-shadow: 0 0 0 10px rgba(34,197,94,0); } }
+  h1 { font-size: clamp(2.1rem, 6.5vw, 3.6rem); line-height: 1.1; margin-bottom: 14px; letter-spacing: -.5px; }
+  .rotator { color: var(--accent); display: inline-block; min-width: 1ch; border-right: 3px solid var(--accent2); padding-right: 4px; animation: caret 0.9s steps(1) infinite; }
+  @keyframes caret { 50% { border-color: transparent; } }
+  .lead { color: var(--muted); font-size: 1.1rem; max-width: 720px; margin-bottom: 28px; }
+  .btns { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn { padding: 11px 22px; border-radius: 12px; font-weight: 600; border: 1px solid var(--border); color: var(--text); background: var(--panel); transition: transform .2s, box-shadow .2s, border-color .2s; display: inline-block; }
+  .btn:hover { text-decoration: none; transform: translateY(-3px); box-shadow: 0 10px 24px var(--glow); border-color: var(--accent); }
+  .btn.primary { background: var(--accent); color: #04121c; border-color: var(--accent); }
+
+  /* stats */
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 14px; margin-top: 44px; }
+  .stat { background: var(--panel); border: 1px solid var(--border); border-radius: 14px; padding: 16px; text-align: center; }
+  .stat .num { font-size: 2.2rem; font-weight: 800; color: var(--accent2); line-height: 1.1; }
+  .stat .lbl { color: var(--muted); font-size: .85rem; }
+
+  /* sections */
+  section { padding: 64px 0; border-top: 1px solid var(--border); position: relative; }
+  section.alt { background: var(--bg2); }
+  .eyebrow { color: var(--accent2); font-size: .8rem; text-transform: uppercase; letter-spacing: 2px; font-weight: 700; }
+  h2 { font-size: clamp(1.6rem, 4vw, 2.1rem); margin: 6px 0 10px; }
+  .sub { color: var(--muted); max-width: 720px; margin-bottom: 28px; }
+  .grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); }
+  .card { background: var(--panel); border: 1px solid var(--border); border-radius: 16px; padding: 22px; transition: transform .25s, border-color .25s, box-shadow .25s; }
+  .card:hover { transform: translateY(-5px); border-color: var(--accent); box-shadow: 0 14px 30px var(--glow); }
+  .card h3 { font-size: 1.08rem; margin-bottom: 6px; }
+  .card p, .card li { color: var(--muted); font-size: .95rem; }
+  .card ul { margin: 8px 0 0 18px; }
+  .card .icon { font-size: 1.8rem; margin-bottom: 8px; }
+  .code { margin-top: 12px; font-size: .72rem; color: var(--muted); word-break: break-all; }
+  .chip { display: inline-block; background: color-mix(in srgb, var(--accent) 14%, transparent); color: var(--accent); padding: 3px 11px; border-radius: 999px; font-size: .8rem; }
+  .chip.warm { background: color-mix(in srgb, var(--accent2) 16%, transparent); color: var(--accent2); }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+
+  /* role explorer */
+  .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+  .tab { cursor: pointer; border: 1px solid var(--border); background: var(--panel); color: var(--muted); padding: 9px 16px; border-radius: 999px; font: inherit; font-size: .9rem; font-weight: 600; transition: all .2s; }
+  .tab:hover { color: var(--text); border-color: var(--accent); }
+  .tab[aria-selected="true"] { background: var(--accent); color: #04121c; border-color: var(--accent); }
+  .tab.civil[aria-selected="true"] { background: var(--accent2); border-color: var(--accent2); }
+  .panel { display: none; background: var(--panel); border: 1px solid var(--border); border-radius: 18px; padding: 26px; animation: fadeUp .45s ease; }
+  .panel.show { display: block; }
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+  .panel h3 { font-size: 1.35rem; margin-bottom: 4px; }
+  .panel .badge { font-size: .8rem; color: var(--accent2); margin-bottom: 14px; display: block; }
+  .cols { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); margin-top: 14px; }
+  .cols h4 { font-size: .85rem; text-transform: uppercase; letter-spacing: 1px; color: var(--accent); margin-bottom: 6px; }
+  .cols p, .cols li { color: var(--muted); font-size: .95rem; }
+  .cols ul { margin-left: 18px; }
+
+  /* why construction */
+  .why .card .icon { display: inline-block; animation: bob 3s ease-in-out infinite; }
+  .why .card:nth-child(2) .icon { animation-delay: -.7s; } .why .card:nth-child(3) .icon { animation-delay: -1.4s; } .why .card:nth-child(4) .icon { animation-delay: -2.1s; }
+  @keyframes bob { 50% { transform: translateY(-6px); } }
+
+  /* journey timeline */
+  .timeline { position: relative; padding-left: 28px; display: grid; gap: 26px; }
+  .timeline::before { content: ""; position: absolute; left: 7px; top: 4px; bottom: 4px; width: 2px; background: linear-gradient(var(--accent2), var(--accent)); }
+  .item { position: relative; }
+  .item::before { content: ""; position: absolute; left: -28px; top: 6px; width: 16px; height: 16px; border-radius: 50%; background: var(--bg); border: 3px solid var(--accent2); }
+  .item.now::before { border-color: #22c55e; animation: pulse 1.8s infinite; }
+  .item .when { color: var(--accent2); font-size: .85rem; font-weight: 600; }
+  .item h3 { font-size: 1.1rem; }
+  .item p, .item li { color: var(--muted); font-size: .95rem; }
+  .item ul { margin: 6px 0 0 18px; }
+
+  /* skills */
+  .skills-group { margin-bottom: 20px; }
+  .skills-group h3 { font-size: .95rem; margin-bottom: 8px; color: var(--muted); font-weight: 600; }
+  .skills { display: flex; flex-wrap: wrap; gap: 8px; }
+  .skills .chip { transition: transform .2s; }
+  .skills .chip:hover { transform: translateY(-3px) scale(1.05); }
+
+  /* contact */
+  .links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; }
+  footer { padding: 34px 0 50px; text-align: center; color: var(--muted); font-size: .9rem; border-top: 1px solid var(--border); }
+  .hazard { height: 8px; background: repeating-linear-gradient(45deg, var(--accent2) 0 14px, #111 14px 28px); opacity: .85; }
+
+  /* reveal on scroll */
+  .js .reveal { opacity: 0; transform: translateY(26px); transition: opacity .7s ease, transform .7s ease; }
+  .js .reveal.in { opacity: 1; transform: none; }
+  .js .reveal.d1 { transition-delay: .08s; } .js .reveal.d2 { transition-delay: .16s; } .js .reveal.d3 { transition-delay: .24s; }
+
+  @media (max-width: 720px) {
+    nav ul { gap: 2px; font-size: .78rem; overflow-x: auto; max-width: 100%; }
+    nav .brand { display: none; } nav .wrap { justify-content: center; }
+    nav ul a { padding: 6px 7px; white-space: nowrap; }
+    header.hero { padding: 60px 0 50px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+    .js .reveal { opacity: 1; transform: none; }
+    html { scroll-behavior: auto; }
+  }
+</style>
+</head>
+<body>
+
+<div id="progress"></div>
+
+<nav>
+  <div class="wrap">
+    <span class="brand"><b>R.</b> Sivandhaperumal</span>
+    <ul>
+      <li><a href="#roles">Roles</a></li>
+      <li><a href="#why">Why Me</a></li>
+      <li><a href="#journey">Journey</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#certificates">Certificates</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="blob b1"></div><div class="blob b2"></div>
+  <div class="wrap">
+    <span class="tag"><span class="dot"></span> Open to work · Civil &amp; AI/Data roles</span>
+    <h1>One person.<br>Many roles. I can be your <span class="rotator" id="rotator">Safety Supervisor</span></h1>
+    <p class="lead">I'm Ramajeyam Sivandhaperumal. I spent 7+ years keeping construction and rail track sites safe and compliant, and I'm now studying AI &amp; Data Science. That mix makes me a careful, practical professional for site safety roles, and for data, security, credit analysis and design roles.</p>
+    <div class="btns">
+      <a class="btn primary" href="#roles">Explore my roles</a>
+      <a class="btn" href="https://github.com/YOUR-GITHUB-USERNAME" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a class="btn" href="https://www.figma.com/@YOUR-FIGMA-HANDLE" target="_blank" rel="noopener noreferrer">Figma</a>
+      <a class="btn" href="https://www.linkedin.com/in/ramajeyam" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><div class="num"><span class="count" data-to="7">0</span>+</div><div class="lbl">Years in construction</div></div>
+      <div class="stat"><div class="num"><span class="count" data-to="4">0</span></div><div class="lbl">Forage job simulations</div></div>
+      <div class="stat"><div class="num"><span class="count" data-to="1">0</span></div><div class="lbl">UI/UX internship</div></div>
+      <div class="stat"><div class="num"><span class="count" data-to="5">0</span></div><div class="lbl">Site safety certificates</div></div>
+    </div>
+  </div>
+</header>
+<div class="hazard"></div>
+
+<section id="roles" class="alt">
+  <div class="wrap">
+    <div class="reveal"><span class="eyebrow">Role explorer</span>
+    <h2>Pick a role and see how I fit it</h2>
+    <p class="sub">Tap any role to see what it involves, why I'm suited to it, and the proof behind it.</p></div>
+
+    <div class="tabs reveal" role="tablist" aria-label="Roles">
+      <button class="tab civil" role="tab" aria-selected="true" data-p="p1">🚆 Track Access Supervisor</button>
+      <button class="tab civil" role="tab" aria-selected="false" data-p="p2">🦺 Safety Supervisor</button>
+      <button class="tab" role="tab" aria-selected="false" data-p="p3">💳 Credit Analyst</button>
+      <button class="tab" role="tab" aria-selected="false" data-p="p4">🔐 Cybersecurity Analyst</button>
+      <button class="tab" role="tab" aria-selected="false" data-p="p5">📊 Data Visualisation</button>
+      <button class="tab" role="tab" aria-selected="false" data-p="p6">📈 Data Analyst</button>
+      <button class="tab" role="tab" aria-selected="false" data-p="p7">🎨 UI/UX Designer</button>
+    </div>
+
+    <div class="reveal d1">
+      <div class="panel show" id="p1" role="tabpanel">
+        <h3>Track Access Supervisor</h3><span class="badge">Civil Engineering track</span>
+        <p style="color:var(--muted)">Controls who enters rail track zones, when, and under which permit, so work happens without risk to people or trains.</p>
+        <div class="cols">
+          <div><h4>What the role involves</h4><ul><li>Managing entry to track zones</li><li>Applying permit and safety procedures</li><li>Briefing and coordinating work crews</li></ul></div>
+          <div><h4>Why I fit</h4><p>I did exactly this at GATES PCM Construction in Singapore, in a strictly regulated environment, and turned complex procedures into clear instructions for crews.</p></div>
+          <div><h4>Proof</h4><ul><li>Track Access Supervisor, Sep 2022 – Jul 2024</li><li>WSQ Manage Work at Height</li><li>Rigger &amp; Signalman, Scissor Lift</li></ul></div>
+        </div>
+      </div>
+
+      <div class="panel" id="p2" role="tabpanel">
+        <h3>Safety Supervisor</h3><span class="badge">Civil Engineering track</span>
+        <p style="color:var(--muted)">Makes sure site work follows safety rules, spots hazards early, and keeps the records that prove compliance.</p>
+        <div class="cols">
+          <div><h4>What the role involves</h4><ul><li>Enforcing safety procedures</li><li>Hazard checks and incident reporting</li><li>Compliance documentation</li></ul></div>
+          <div><h4>Why I fit</h4><p>Seven-plus years on live sites, a Civil Engineering diploma and formal supervisor safety training give me both technical understanding and discipline.</p></div>
+          <div><h4>Proof</h4><ul><li>Building Construction Supervisors Safety Course</li><li>Registered Earthworks Supervisor (SCAL / SP Group)</li><li>WSQ work-at-height</li></ul></div>
+        </div>
+      </div>
+
+      <div class="panel" id="p3" role="tabpanel">
+        <h3>Credit Analyst</h3><span class="badge">AI &amp; Data Science track</span>
+        <p style="color:var(--muted)">Reads a company's financial health and its industry to judge how safe it is to lend to.</p>
+        <div class="cols">
+          <div><h4>What the role involves</h4><ul><li>Analysing financial statements</li><li>Researching the borrower's industry</li><li>Summarising risk clearly</li></ul></div>
+          <div><h4>Why I fit</h4><p>I completed hands-on financial health and industry research tasks, and my estimating, costing and construction knowledge helps me understand construction-sector clients.</p></div>
+          <div><h4>Proof</h4><ul><li>Credit Analyst Job Simulation, Standard Chartered via Forage, Dec 2026</li></ul></div>
+        </div>
+      </div>
+
+      <div class="panel" id="p4" role="tabpanel">
+        <h3>Cybersecurity Analyst</h3><span class="badge">AI &amp; Data Science track</span>
+        <p style="color:var(--muted)">Protects systems by controlling who can access what, and by assessing and reducing risk.</p>
+        <div class="cols">
+          <div><h4>What the role involves</h4><ul><li>Identity &amp; access management</li><li>Assessing security strategy</li><li>Integrating security into platforms</li></ul></div>
+          <div><h4>Why I fit</h4><p>Access control is my everyday background: I decided who could enter dangerous zones. IAM applies the same thinking to digital systems.</p></div>
+          <div><h4>Proof</h4><ul><li>Cybersecurity Analyst (IAM) Job Simulation, Tata via Forage, Dec 2026</li></ul></div>
+        </div>
+      </div>
+
+      <div class="panel" id="p5" role="tabpanel">
+        <h3>Data Visualisation</h3><span class="badge">AI &amp; Data Science track</span>
+        <p style="color:var(--muted)">Turns numbers into clear visuals so decision-makers understand them quickly.</p>
+        <div class="cols">
+          <div><h4>What the role involves</h4><ul><li>Framing the business question</li><li>Choosing the right chart</li><li>Presenting insights</li></ul></div>
+          <div><h4>Why I fit</h4><p>I learned to explain complex procedures simply to site crews, which is the same skill as explaining data simply.</p></div>
+          <div><h4>Proof</h4><ul><li>Data Visualisation Job Simulation, Tata via Forage, Dec 2026</li></ul></div>
+        </div>
+      </div>
+
+      <div class="panel" id="p6" role="tabpanel">
+        <h3>Data Analyst</h3><span class="badge">AI &amp; Data Science track</span>
+        <p style="color:var(--muted)">Collects and examines data to answer business questions and support decisions.</p>
+        <div class="cols">
+          <div><h4>What the role involves</h4><ul><li>Cleaning and checking records</li><li>Finding patterns</li><li>Reporting findings</li></ul></div>
+          <div><h4>Why I fit</h4><p>Accurate records and compliance reports were part of my daily work, and I'm now studying AI &amp; Data Science to build the technical side.</p></div>
+          <div><h4>Proof</h4><ul><li>B.Tech AI &amp; DS (4th semester)</li><li>Data and credit job simulations</li><li>Construction MIS coursework</li></ul></div>
+        </div>
+      </div>
+
+      <div class="panel" id="p7" role="tabpanel">
+        <h3>UI/UX Designer</h3><span class="badge">AI &amp; Data Science track</span>
+        <p style="color:var(--muted)">Designs products that are clear, usable and safe for real people.</p>
+        <div class="cols">
+          <div><h4>What the role involves</h4><ul><li>User flows and wireframes</li><li>Visual design</li><li>Clear, accessible interfaces</li></ul></div>
+          <div><h4>Why I fit</h4><p>My technical drawing background plus a user-safety-first mindset: if instructions confuse people on a site, mistakes happen, and the same is true on a screen.</p></div>
+          <div><h4>Proof</h4><ul><li>UI/UX Design Intern, Vebbox Software Solutions (Jul–Sep 2026)</li><li>Certificate of Appreciation</li></ul></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="why">
+  <div class="wrap why">
+    <div class="reveal"><span class="eyebrow">Why me</span>
+    <h2>What construction taught me that I bring to every role</h2>
+    <p class="sub">Years on real sites shaped how I work, whether I'm on a rail track or in a spreadsheet.</p></div>
+    <div class="grid">
+      <div class="card reveal d1"><div class="icon">🎯</div><h3>Attention to detail</h3><p>On a track site one missed check can hurt someone. I carry that precision into data, records and design.</p></div>
+      <div class="card reveal d2"><div class="icon">🔑</div><h3>Access thinking</h3><p>Deciding who may enter a zone is the same logic as identity and access management in cybersecurity.</p></div>
+      <div class="card reveal d3"><div class="icon">📣</div><h3>Clear communication</h3><p>I turn complex procedures into simple instructions, useful for dashboards and for user interfaces.</p></div>
+      <div class="card reveal d1"><div class="icon">⏱️</div><h3>Working to deadlines</h3><p>Site schedules don't wait. I plan, coordinate teams and deliver.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="journey" class="alt">
+  <div class="wrap">
+    <div class="reveal"><span class="eyebrow">Journey</span>
+    <h2>From site engineer to AI &amp; Data student</h2></div>
+    <div class="timeline">
+      <div class="item now reveal"><span class="when">Now · 2nd year (4th semester)</span>
+        <h3>B.Tech, Artificial Intelligence &amp; Data Science</h3>
+        <p>Mookambigai College of Engineering, Anna University · Expected graduation: YEAR</p></div>
+      <div class="item reveal"><span class="when">Dec 2026</span>
+        <h3>Four Forage job simulations completed</h3>
+        <p>Credit Analyst, Cybersecurity (IAM), Data Visualisation and Partnering with AI in the Workplace.</p></div>
+      <div class="item reveal"><span class="when">Jul – Sep 2026 · Thanjavur</span>
+        <h3>UI/UX Design Intern · Vebbox Software Solutions</h3>
+        <ul><li>Two-month internship, recognised for exceptional performance with a Certificate of Appreciation.</li></ul></div>
+      <div class="item reveal"><span class="when">Sep 2022 – Jul 2024 · Singapore</span>
+        <h3>Track Access Supervisor · GATES PCM Construction Ltd</h3>
+        <ul><li>Supervised safe access and work on rail track sites under permit and safety procedures.</li><li>Coordinated crews and kept site records and compliance documentation.</li></ul></div>
+      <div class="item reveal"><span class="when">2012 – 2015</span>
+        <h3>Diploma in Civil Engineering · Srinivasa Polytechnic College, Pudukkottai</h3>
+        <p>First Class, 79%. Estimating &amp; Costing, Surveying, Construction Management with MIS, CAD and engineering graphics. First prize, Technical Quiz (2013–14).</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <div class="reveal"><span class="eyebrow">Practical work</span>
+    <h2>Projects &amp; simulations</h2></div>
+    <div class="grid">
+      <article class="card reveal d1"><h3>UI/UX Design Internship</h3><p>Vebbox Software Solutions · Jul–Sep 2026</p>
+        <ul><li>Two months of real design work with a Certificate of Appreciation</li></ul>
+        <div class="chips"><span class="chip">UI/UX</span><span class="chip">Design</span></div>
+        <p style="margin-top:12px"><a href="https://www.figma.com/@YOUR-FIGMA-HANDLE" target="_blank" rel="noopener noreferrer">See designs on Figma →</a></p></article>
+      <article class="card reveal d2"><h3>Credit Analyst Simulation</h3><p>Standard Chartered via Forage</p>
+        <ul><li>Financial health analysis</li><li>Industry research</li></ul>
+        <div class="chips"><span class="chip">Credit</span><span class="chip">Research</span></div></article>
+      <article class="card reveal d3"><h3>Cybersecurity: IAM</h3><p>Tata via Forage</p>
+        <ul><li>IAM fundamentals and strategy assessment</li><li>Custom IAM solutions, platform integration</li></ul>
+        <div class="chips"><span class="chip">IAM</span><span class="chip">Access Control</span></div></article>
+      <article class="card reveal d1"><h3>Data Visualisation</h3><p>Tata via Forage</p>
+        <ul><li>Framed a business scenario, chose suitable visuals</li><li>Built charts and presented insights</li></ul>
+        <div class="chips"><span class="chip">Charts</span><span class="chip">Insights</span></div></article>
+      <article class="card reveal d2"><h3>Partnering with AI at Work</h3><p>Datacom via Forage</p>
+        <ul><li>Used generative AI to research, write, design and debug</li><li>Built client-ready reports and presentations</li><li>Fixed a website issue by guiding AI through testing</li></ul>
+        <div class="chips"><span class="chip">Generative AI</span><span class="chip">Problem solving</span></div></article>
+      <article class="card reveal d3"><h3>This Portfolio</h3><p>Designed and built with AI tools (ChatGPT, Claude and Gemini).</p>
+        <div class="chips"><span class="chip">AI-assisted</span><span class="chip">HTML/CSS/JS</span></div></article>
+    </div>
+  </div>
+</section>
+
+<section id="certificates" class="alt">
+  <div class="wrap">
+    <div class="reveal"><span class="eyebrow">Credentials</span>
+    <h2>Certificates</h2>
+    <p class="sub">Forage certificates include verification codes so employers can confirm them.</p></div>
+    <div class="grid">
+      <article class="card reveal d1"><h3>Credit Analyst Job Simulation</h3><p>Standard Chartered via Forage · Dec 18, 2026</p><div class="code">Enrolment code: 6b25406a466f27393761ce20</div></article>
+      <article class="card reveal d2"><h3>Data Visualisation: Empowering Business with Effective Insights</h3><p>Tata via Forage · Dec 16, 2026</p><div class="code">Enrolment code: 6b22a4db70c069353915ee27</div></article>
+      <article class="card reveal d3"><h3>Cybersecurity Analyst Job Simulation (IAM)</h3><p>Tata via Forage · Dec 16, 2026</p><div class="code">Enrolment code: 6b227aca65e16327b530b58b</div></article>
+      <article class="card reveal d1"><h3>Partnering with AI in the Workplace</h3><p>Datacom via Forage · Dec 16, 2026</p></article>
+      <article class="card reveal d2"><h3>Certificate of Appreciation</h3><p>UI/UX Design Internship, Vebbox Software Solutions · Sep 2026</p></article>
+    </div>
+    <h3 class="reveal" style="margin:30px 0 4px; font-size:1.05rem">Safety &amp; site certifications</h3>
+    <div class="chips reveal">
+      <span class="chip warm">WSQ Manage Work at Height (2024)</span>
+      <span class="chip warm">WSQ Rigger &amp; Signalman Tasks (2024)</span>
+      <span class="chip warm">WSQ Operate Scissor Lift (2025)</span>
+      <span class="chip warm">Registered Earthworks Supervisor, SCAL Academy / SP Group (Nov 2024)</span>
+      <span class="chip warm">Building Construction Supervisors Safety Course (Jan 2017)</span>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <div class="reveal"><span class="eyebrow">Toolbox</span><h2>Skills</h2></div>
+    <div class="skills-group reveal"><h3>Civil &amp; safety</h3><div class="skills"><span class="chip warm">Track Access Control</span><span class="chip warm">Permit &amp; Safety Procedures</span><span class="chip warm">Site Records &amp; Compliance</span><span class="chip warm">Estimating &amp; Costing</span><span class="chip warm">Surveying</span><span class="chip warm">Technical Drawing / CAD</span><span class="chip warm">Crew Coordination</span></div></div>
+    <div class="skills-group reveal"><h3>Data &amp; finance</h3><div class="skills"><span class="chip">Data Visualisation</span><span class="chip">Framing Business Questions</span><span class="chip">Chart Selection</span><span class="chip">Communicating Insights</span><span class="chip">Financial Health Analysis</span><span class="chip">Industry Research</span></div></div>
+    <div class="skills-group reveal"><h3>Security</h3><div class="skills"><span class="chip">Identity &amp; Access Management</span><span class="chip">Access Control</span><span class="chip">Risk Assessment</span><span class="chip">Policy Compliance</span><span class="chip">Incident Reporting</span></div></div>
+    <div class="skills-group reveal"><h3>Design &amp; AI</h3><div class="skills"><span class="chip">UI/UX Design</span><span class="chip">Visual Design</span><span class="chip">Generative AI Tools</span><span class="chip">AI-assisted Troubleshooting</span></div></div>
+    <div class="skills-group reveal"><h3>Professional</h3><div class="skills"><span class="chip">Documentation</span><span class="chip">Attention to Detail</span><span class="chip">Team Supervision</span><span class="chip">Working to Deadlines</span><span class="chip">Tamil (native)</span><span class="chip">English</span></div></div>
+    <!-- Add Figma, Python, SQL, Excel, Power BI etc. here ONLY for tools you can actually use. -->
+  </div>
+</section>
+
+<div class="hazard"></div>
+<section id="contact" class="alt">
+  <div class="wrap">
+    <div class="reveal"><span class="eyebrow">Let's work together</span>
+    <h2>Need a safety supervisor, analyst or designer?</h2>
+    <p class="lead">Open to Track Access / Safety Supervisor roles, and to credit, cybersecurity, data and UI/UX internships or entry-level positions.</p></div>
+    <div class="links reveal">
+      <a class="btn primary" href="mailto:SIVANDHAPERUMALRAMAJEYAM6@GMAIL.COM">Email me</a>
+      <a class="btn" href="https://www.linkedin.com/in/ramajeyam" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a class="btn" href="https://github.com/YOUR-GITHUB-USERNAME" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a class="btn" href="https://www.figma.com/@YOUR-FIGMA-HANDLE" target="_blank" rel="noopener noreferrer">Figma</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">© 2026 Ramajeyam Sivandhaperumal · Tamil Nadu, India</div>
+</footer>
+
+<script>
+(function () {
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* rotating role text */
+  var roles = ['Track Access Supervisor', 'Safety Supervisor', 'Credit Analyst', 'Cybersecurity Analyst', 'Data Analyst', 'UI/UX Designer'];
+  var el = document.getElementById('rotator'), ri = 0, ci = 0, del = false;
+  if (reduce) { el.style.animation = 'none'; el.textContent = roles[0]; }
+  else {
+    (function tick() {
+      var word = roles[ri];
+      el.textContent = word.slice(0, ci);
+      if (!del && ci === word.length) { del = true; return setTimeout(tick, 1400); }
+      if (del && ci === 0) { del = false; ri = (ri + 1) % roles.length; }
+      ci += del ? -1 : 1;
+      setTimeout(tick, del ? 35 : 70);
+    })();
+  }
+
+  /* role tabs */
+  var tabs = document.querySelectorAll('.tab'), panels = document.querySelectorAll('.panel');
+  tabs.forEach(function (t) {
+    t.addEventListener('click', function () {
+      tabs.forEach(function (x) { x.setAttribute('aria-selected', 'false'); });
+      panels.forEach(function (p) { p.classList.remove('show'); });
+      t.setAttribute('aria-selected', 'true');
+      document.getElementById(t.dataset.p).classList.add('show');
+    });
+  });
+
+  /* reveal on scroll + counters */
+  function countUp(node) {
+    var to = +node.dataset.to, start = null;
+    if (reduce) { node.textContent = to; return; }
+    function step(ts) {
+      if (!start) start = ts;
+      var p = Math.min((ts - start) / 1200, 1);
+      node.textContent = Math.round(to * (1 - Math.pow(1 - p, 3)));
+      if (p < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+  var counted = false;
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(function (n) { io.observe(n); });
+    var so = new IntersectionObserver(function (entries) {
+      if (entries[0].isIntersecting && !counted) { counted = true; document.querySelectorAll('.count').forEach(countUp); }
+    }, { threshold: 0.4 });
+    so.observe(document.querySelector('.stats'));
+  } else {
+    document.querySelectorAll('.reveal').forEach(function (n) { n.classList.add('in'); });
+    document.querySelectorAll('.count').forEach(function (n) { n.textContent = n.dataset.to; });
+  }
+
+  /* scroll progress + active nav */
+  var bar = document.getElementById('progress');
+  var links = document.querySelectorAll('nav ul a'), secs = [];
+  links.forEach(function (a) { var s = document.querySelector(a.getAttribute('href')); if (s) secs.push([a, s]); });
+  function onScroll() {
+    var h = document.documentElement;
+    bar.style.width = (h.scrollTop / (h.scrollHeight - h.clientHeight) * 100) + '%';
+    var y = h.scrollTop + 120, cur = null;
+    secs.forEach(function (p) { if (p[1].offsetTop <= y) cur = p[0]; });
+    links.forEach(function (a) { a.classList.toggle('active', a === cur); });
+  }
+  window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+})();
+</script>
+</body>
+</html>
